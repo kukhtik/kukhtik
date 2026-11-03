@@ -7,6 +7,7 @@ I build systems where an LLM's output has to survive a machine check — test or
 
 ## Selected work
 
+- **Hybrid agent harness** ([in Open_space](https://github.com/kukhtik/Open_space)) — verification-first execution: a frozen task card with a hidden expected value, a model-free oracle that recomputes from the repository, a verifier that is never the executor's model, and fail-closed gates — **9 accepted cards, 7/7 independent passes, 8/8 oracle matches**, chosen against four earlier topologies measured on the same cards.
 - **[hermes-reform](https://github.com/kukhtik/hermes-reform)** — core/desktop stability & security work on an agent harness: 21 merged reform branches with CI + independent model review; includes the runbook for a multi-profile gateway (one bot, 13 agent profiles, DM-topic routing).
 - **[engineer-companion](https://github.com/kukhtik/engineer-companion)** — offline RAG over linear-accelerator documentation: **21,214 facts** catalogued, **96/100** on a 100-case evidence benchmark, **p50 130 ms / p95 1,193 ms** on CPU (hybrid LanceDB + BM25, local embeddings + reranker).
 - **[RIGGER](https://github.com/kukhtik/RIGGER)** — AI auto-rigging: 3D model or screenshots → VRM 1.0 (53-bone skeleton, RBF/Laplacian skin weights, 17 expressions, perceptual QA gates).
