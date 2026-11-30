@@ -1,14 +1,14 @@
 # Maxim Kukhto · [@kukhtik](https://github.com/kukhtik)
 
 **Python / AI-ML engineer** — agentic systems · offline RAG · tool-verification loops · numerical engineering.
-Remote · Mogilev, Belarus · [linkedin.com/in/max-kukhto-294682165](https://www.linkedin.com/in/max-kukhto-294682165/) · maxkukhto@gmail.com
+Remote · Mogilev, Belarus · [linkedin.com/in/max-kukhto-517091337](https://www.linkedin.com/in/max-kukhto-517091337/) · maxkukhto@gmail.com
 
 I build systems where an LLM's output has to survive a machine check — test oracles, checksum-pinned files, measured latency, spend caps. Every number below comes from a measured run; the full showcase with screenshots is [**Open_space**](https://github.com/kukhtik/Open_space).
 
 ## Selected work
 
 - **Hybrid agent harness** ([in Open_space](https://github.com/kukhtik/Open_space)) — verification-first execution: a frozen task card with a hidden expected value, a model-free oracle that recomputes from the repository, a verifier that is never the executor's model, and fail-closed gates — **9 accepted cards, 7/7 independent passes, 8/8 oracle matches**, chosen against four earlier topologies measured on the same cards.
-- **[hermes-reform](https://github.com/kukhtik/hermes-reform)** — core/desktop stability & security work on an agent harness: 21 merged reform branches with CI + independent model review; includes the runbook for a multi-profile gateway (one bot, 13 agent profiles, DM-topic routing).
+- **Agent harness — core/desktop stability & security** — 21 merged reform branches with CI + independent model review, plus the runbook for a multi-profile gateway (one bot, 13 agent profiles, DM-topic routing). The core is proprietary; the architecture and the measured numbers are in [**Open_space**](https://github.com/kukhtik/Open_space).
 - **[engineer-companion](https://github.com/kukhtik/engineer-companion)** — offline RAG over linear-accelerator documentation: **21,214 facts** catalogued, **96/100** on a 100-case evidence benchmark, **p50 130 ms / p95 1,193 ms** on CPU (hybrid LanceDB + BM25, local embeddings + reranker).
 - **[RIGGER](https://github.com/kukhtik/RIGGER)** — AI auto-rigging: 3D model or screenshots → VRM 1.0 (53-bone skeleton, RBF/Laplacian skin weights, 17 expressions, perceptual QA gates).
 - **[neuro-property-trade](https://github.com/kukhtik/neuro-property-trade)** — deterministic board-game engine (Godot 4): append-only event log, AI seats submit intents the engine validates — 161 headless tests green.
