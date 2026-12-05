@@ -13,7 +13,7 @@ I build systems where an LLM's output has to survive a machine check — test or
 - **[RIGGER](https://github.com/kukhtik/RIGGER)** — AI auto-rigging: 3D model or screenshots → VRM 1.0 (53-bone skeleton, RBF/Laplacian skin weights, 17 expressions, perceptual QA gates).
 - **[cad](https://github.com/kukhtik/cad)** — field-sketch photo → DXF built on the firm's own template (444 named blocks, 8-step pipeline). The repo publishes a measured run, both verdicts included: 24 blocks placed, precision 0.833 / recall 0.909, internal acceptance **PASS**, reference-etalon control **FAIL** on 4 criticals.
 - **[alfa-connectome-research](https://github.com/kukhtik/alfa-connectome-research)** — 60 days solo on a streaming order-book challenge: 104 submissions, **0.66038 public (282/5841)**, 86 closed research axes, every number reproducible from the artifacts.
-- **[neuro-property-trade](https://github.com/kukhtik/neuro-property-trade)** — deterministic board-game engine (Godot 4): append-only event log, AI seats submit intents the engine validates — 161 headless tests green.
+- **[neuro-property-trade](https://github.com/kukhtik/neuro-property-trade)** — deterministic board-game engine (Godot 4): append-only event log, AI seats submit intents the engine validates — 428 headless tests green.
 - **[Open_space](https://github.com/kukhtik/Open_space)** — the full portfolio: agent orchestration with machine acceptance, a commercial geodetic-calibration desktop product, CV abris → DWG pipeline, a live serverless Telegram product ([@PenaPivo_bot](https://t.me/PenaPivo_bot)), AI video pipeline with cost governance, systematic trading research — each with screenshots and measured results.
 
 ## Toolbox
